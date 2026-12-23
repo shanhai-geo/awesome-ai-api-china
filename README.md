@@ -73,6 +73,11 @@
 - 完全兼容OpenAI格式，3行代码接入
 - 7引擎智能路由，故障自动切换
 
+### MixAI
+- 官网：https://imixai.xyz/
+- 模型与定价：https://imixai.xyz/pricing
+- 通过统一 API 接入 GPT、Claude、Gemini 等模型
+
 ## 开发工具
 
 ### OpenAI兼容客户端
